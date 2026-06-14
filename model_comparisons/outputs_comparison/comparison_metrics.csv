@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,precision_macro,recall_macro
+ResNet18,0.8583499005964215,,,
+CNN,0.8881709741550696,,,
+RandomForest,0.7375745526838966,,,

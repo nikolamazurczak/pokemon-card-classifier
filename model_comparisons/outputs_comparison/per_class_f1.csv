@@ -1,0 +1,14 @@
+,ResNet18,CNN,RandomForest
+Colorless,0.81,0.89,0.73
+Darkness,0.85,0.85,0.7
+Dragon,0.63,0.67,0.34
+Fairy,0.76,0.58,0.63
+Fighting,0.88,0.94,0.75
+Fire,0.86,0.93,0.65
+Grass,0.94,0.94,0.83
+Lightning,0.86,0.9,0.69
+Metal,0.72,0.69,0.59
+Psychic,0.87,0.93,0.76
+Water,0.93,0.92,0.87
+macro,0.83,0.84,0.68
+weighted,0.86,0.89,0.73

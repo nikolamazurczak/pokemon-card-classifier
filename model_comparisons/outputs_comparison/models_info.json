@@ -1,0 +1,322 @@
+[
+  {
+    "model": "ResNet18",
+    "outputs_dir": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_ResNet18\\outputs_resnet18",
+    "metrics_json": {
+      "accuracy": 0.8583499005964215
+    },
+    "reports": {
+      "text": {
+        "per_class": {
+          "Colorless": {
+            "precision": 0.78,
+            "recall": 0.84,
+            "f1-score": 0.81,
+            "support": 252
+          },
+          "Darkness": {
+            "precision": 0.9,
+            "recall": 0.81,
+            "f1-score": 0.85,
+            "support": 137
+          },
+          "Dragon": {
+            "precision": 0.56,
+            "recall": 0.71,
+            "f1-score": 0.63,
+            "support": 58
+          },
+          "Fairy": {
+            "precision": 0.64,
+            "recall": 0.95,
+            "f1-score": 0.76,
+            "support": 41
+          },
+          "Fighting": {
+            "precision": 0.86,
+            "recall": 0.9,
+            "f1-score": 0.88,
+            "support": 213
+          },
+          "Fire": {
+            "precision": 0.86,
+            "recall": 0.85,
+            "f1-score": 0.86,
+            "support": 203
+          },
+          "Grass": {
+            "precision": 0.95,
+            "recall": 0.93,
+            "f1-score": 0.94,
+            "support": 270
+          },
+          "Lightning": {
+            "precision": 0.9,
+            "recall": 0.81,
+            "f1-score": 0.86,
+            "support": 151
+          },
+          "Metal": {
+            "precision": 0.67,
+            "recall": 0.79,
+            "f1-score": 0.72,
+            "support": 109
+          },
+          "Psychic": {
+            "precision": 0.94,
+            "recall": 0.82,
+            "f1-score": 0.87,
+            "support": 268
+          },
+          "Water": {
+            "precision": 0.94,
+            "recall": 0.91,
+            "f1-score": 0.93,
+            "support": 310
+          },
+          "macro": {
+            "precision": 0.82,
+            "recall": 0.85,
+            "f1-score": 0.83,
+            "support": 2012
+          },
+          "weighted": {
+            "precision": 0.87,
+            "recall": 0.86,
+            "f1-score": 0.86,
+            "support": 2012
+          }
+        }
+      }
+    },
+    "predictions_npz": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_ResNet18\\outputs_resnet18\\predictions_resnet18.npz",
+    "predictions_data": [
+      "y_test",
+      "p_test",
+      "classes",
+      "test_files",
+      "test_indices"
+    ],
+    "training_history": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_ResNet18\\outputs_resnet18\\training_history.npz",
+    "confusion_text": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_ResNet18\\outputs_resnet18\\eval\\confusion_matrix.txt",
+    "model_files": [
+      {
+        "path": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_ResNet18\\outputs_resnet18\\model_resnet18.pt",
+        "size_mb": 42.73292064666748
+      }
+    ]
+  },
+  {
+    "model": "CNN",
+    "outputs_dir": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_CNN\\outputs_cnn",
+    "metrics_json": {
+      "accuracy": 0.8881709741550696
+    },
+    "reports": {
+      "text": {
+        "per_class": {
+          "Colorless": {
+            "precision": 0.85,
+            "recall": 0.94,
+            "f1-score": 0.89,
+            "support": 233
+          },
+          "Darkness": {
+            "precision": 0.88,
+            "recall": 0.83,
+            "f1-score": 0.85,
+            "support": 111
+          },
+          "Dragon": {
+            "precision": 0.6,
+            "recall": 0.76,
+            "f1-score": 0.67,
+            "support": 58
+          },
+          "Fairy": {
+            "precision": 0.42,
+            "recall": 0.96,
+            "f1-score": 0.58,
+            "support": 28
+          },
+          "Fighting": {
+            "precision": 0.98,
+            "recall": 0.9,
+            "f1-score": 0.94,
+            "support": 243
+          },
+          "Fire": {
+            "precision": 0.94,
+            "recall": 0.91,
+            "f1-score": 0.93,
+            "support": 206
+          },
+          "Grass": {
+            "precision": 0.95,
+            "recall": 0.93,
+            "f1-score": 0.94,
+            "support": 267
+          },
+          "Lightning": {
+            "precision": 0.91,
+            "recall": 0.89,
+            "f1-score": 0.9,
+            "support": 183
+          },
+          "Metal": {
+            "precision": 0.66,
+            "recall": 0.72,
+            "f1-score": 0.69,
+            "support": 113
+          },
+          "Psychic": {
+            "precision": 0.96,
+            "recall": 0.9,
+            "f1-score": 0.93,
+            "support": 273
+          },
+          "Water": {
+            "precision": 0.97,
+            "recall": 0.88,
+            "f1-score": 0.92,
+            "support": 297
+          },
+          "macro": {
+            "precision": 0.83,
+            "recall": 0.87,
+            "f1-score": 0.84,
+            "support": 2012
+          },
+          "weighted": {
+            "precision": 0.9,
+            "recall": 0.89,
+            "f1-score": 0.89,
+            "support": 2012
+          }
+        }
+      }
+    },
+    "predictions_npz": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_CNN\\outputs_cnn\\predictions_model2.npz",
+    "predictions_data": [
+      "y_test",
+      "p_test",
+      "classes",
+      "test_files",
+      "test_indices"
+    ],
+    "training_history": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_CNN\\outputs_cnn\\training_history.npz",
+    "confusion_text": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_CNN\\outputs_cnn\\eval\\confusion_matrix.txt",
+    "model_files": [
+      {
+        "path": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_CNN\\outputs_cnn\\model2.pt",
+        "size_mb": 0.25609302520751953
+      }
+    ]
+  },
+  {
+    "model": "RandomForest",
+    "outputs_dir": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_RandomForest\\outputs_rf_resnet18",
+    "metrics_json": {
+      "accuracy": 0.7375745526838966
+    },
+    "reports": {
+      "text": {
+        "per_class": {
+          "Colorless": {
+            "precision": 0.69,
+            "recall": 0.77,
+            "f1-score": 0.73,
+            "support": 236
+          },
+          "Darkness": {
+            "precision": 0.62,
+            "recall": 0.8,
+            "f1-score": 0.7,
+            "support": 122
+          },
+          "Dragon": {
+            "precision": 0.39,
+            "recall": 0.3,
+            "f1-score": 0.34,
+            "support": 64
+          },
+          "Fairy": {
+            "precision": 0.94,
+            "recall": 0.47,
+            "f1-score": 0.63,
+            "support": 36
+          },
+          "Fighting": {
+            "precision": 0.75,
+            "recall": 0.74,
+            "f1-score": 0.75,
+            "support": 206
+          },
+          "Fire": {
+            "precision": 0.65,
+            "recall": 0.65,
+            "f1-score": 0.65,
+            "support": 177
+          },
+          "Grass": {
+            "precision": 0.86,
+            "recall": 0.8,
+            "f1-score": 0.83,
+            "support": 274
+          },
+          "Lightning": {
+            "precision": 0.72,
+            "recall": 0.66,
+            "f1-score": 0.69,
+            "support": 162
+          },
+          "Metal": {
+            "precision": 0.66,
+            "recall": 0.53,
+            "f1-score": 0.59,
+            "support": 121
+          },
+          "Psychic": {
+            "precision": 0.75,
+            "recall": 0.76,
+            "f1-score": 0.76,
+            "support": 302
+          },
+          "Water": {
+            "precision": 0.83,
+            "recall": 0.9,
+            "f1-score": 0.87,
+            "support": 312
+          },
+          "macro": {
+            "precision": 0.72,
+            "recall": 0.67,
+            "f1-score": 0.68,
+            "support": 2012
+          },
+          "weighted": {
+            "precision": 0.74,
+            "recall": 0.74,
+            "f1-score": 0.73,
+            "support": 2012
+          }
+        }
+      }
+    },
+    "predictions_npz": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_RandomForest\\outputs_rf_resnet18\\predictions_rf_resnet18.npz",
+    "predictions_data": [
+      "y_test",
+      "p_test",
+      "classes",
+      "test_files",
+      "test_indices"
+    ],
+    "confusion_text": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_RandomForest\\outputs_rf_resnet18\\eval\\confusion_matrix.txt",
+    "model_files": [
+      {
+        "path": "C:\\Users\\Nikola\\Python\\pokemon-card-classifier\\Pokemon_RandomForest\\outputs_rf_resnet18\\rf_classifier.joblib",
+        "size_mb": 70.58125400543213
+      }
+    ]
+  }
+]

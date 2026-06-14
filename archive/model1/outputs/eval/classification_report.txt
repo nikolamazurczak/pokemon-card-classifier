@@ -1,0 +1,17 @@
+              precision    recall  f1-score   support
+
+   Colorless       0.65      0.85      0.74       240
+    Darkness       0.76      0.79      0.77       138
+      Dragon       0.36      0.24      0.29        59
+       Fairy       0.97      0.82      0.89        39
+    Fighting       0.84      0.84      0.84       229
+        Fire       0.87      0.91      0.89       184
+       Grass       0.88      0.94      0.90       247
+   Lightning       0.98      0.68      0.81       167
+       Metal       0.43      0.03      0.05       117
+     Psychic       0.72      0.90      0.80       290
+       Water       0.89      0.92      0.91       302
+
+    accuracy                           0.80      2012
+   macro avg       0.76      0.72      0.72      2012
+weighted avg       0.79      0.80      0.78      2012

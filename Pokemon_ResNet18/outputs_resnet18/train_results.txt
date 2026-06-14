@@ -1,0 +1,2 @@
+Test ACC = 0.8583
+Test AUC = 0.9841
